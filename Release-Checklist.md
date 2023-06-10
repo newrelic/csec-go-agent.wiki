@@ -7,14 +7,14 @@ It is important to perform the following steps as a pair so there are two brains
 1. Is the agent ready for release?
 
    - Agent and new functionality have been tested against the production, staging. Make sure testing follows the [AGENT TESTING PIPELINE](https://docs.google.com/document/d/1yvYRJ6HR5Ac8Bc9U_b_AM3MB0b6tSNioydFTCMJqNfU/edit?usp=sharing) document
-   - be sure to save notes somewhere of the results of this testing, this way we can go back and review it later if there is an issue with the release
+   - Be sure to save notes somewhere of the results of this testing, this way we can go back and review it later if there is an issue with the release
    - Make sure to update the README.md, and CHANGELOG.md for the work you've done.
      - New integrations should be added to [README.md](https://github.com/newrelic/csec-go-agent#instrumentation-packages)
    - Ensure that any releases of integration packages are noted in the [CHANGELOG.md](https://github.com/newrelic/csec-go-agent/blob/main/Changelog.md)
 
 2. Create, review, and merge a commit into the `dev` branch with these version changes:
 
-   - Change the version and BuildNumber in [config.go](https://github.com/newrelic/csec-go-agent/blob/main/internal/security_utils/config.go)
+   - Change the CollectorVersion and BuildNumber in [config.go](https://github.com/newrelic/csec-go-agent/blob/main/internal/security_utils/config.go)
    - Add a new section header to the top of [CHANGELOG.md](https://github.com/newrelic/csec-go-agent/blob/main/Changelog.md)
 
 3. Open a pull request from the `dev` branch into `main`
@@ -33,6 +33,6 @@ It is important to perform the following steps as a pair so there are two brains
 
 7. Close all public PRs that have just been released!
 
-8. Announce the release in the #csec-help room.
+8. Announce the release in the #help-iast room.
 
-9. Update csec-security-agent version in [nrsecurityagent](https://github.com/newrelic/go-agent/blob/nrsecurityagent/v3/integrations/nrsecurityagent/go.mod#L6) integration pacakge and publish a new Release for nrsecurityagent
+9. Update csec-security-agent version in [nrsecurityagent](https://github.com/newrelic/go-agent/blob/nrsecurityagent/v3/integrations/nrsecurityagent/go.mod#L6) integration package and publish a [new release](https://github.com/newrelic/go-agent/wiki/Release-Checklist) for nrsecurityagent
